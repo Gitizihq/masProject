@@ -15,12 +15,12 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "^24.9.2",
-    "mastra": "^0.17.5",
+    "mastra": "^0.17.0",
     "tsx": "^4.19.2",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@mastra/core": "^0.22.2",
+    "@mastra/core": "^0.21.1",
     "@mastra/mcp": "^0.14.1",
     "@openrouter/ai-sdk-provider": "^1.2.0",
     "ai": "^4.2.15",
